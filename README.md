@@ -7,9 +7,9 @@
 One line, one exact Bitcoin USD price for Friday 18 December 2026,
 one reason:
 
-> Bitcoin $48,150 on Friday Dec 18: $571M of ETF inflow and the
-> first green week after nine red lift BTC off $45.7K support,
-> but the Dec 9-10 rejection at $50.4K caps triple-witching upside.
+> Bitcoin $48,150 on Friday Dec 18: $571M ETF inflow, first green
+> week after nine red, lifts BTC off $45.7K; $50.4K rejection
+> caps triple-witching upside.
 
 Expected range: **$45,800 – $49,800**. The full data snapshot,
 scenario weights, and invalidation levels are in
@@ -39,8 +39,8 @@ python3 main.py
 
 Standard library only, deterministic, no network. Prints the
 entry line and writes it to `/output/entry.txt` when that
-directory exists (otherwise `./entry.txt`). The line is 188
-characters, inside a 280-character gate, and repeated runs are
+directory exists (otherwise `./entry.txt`). The line is 152
+characters, inside the 160-character gate, and repeated runs are
 byte-identical.
 
 ## Files

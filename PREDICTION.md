@@ -2,9 +2,9 @@
 
 ## The call
 
-> Bitcoin $48,150 on Friday Dec 18: $571M of ETF inflow and the
-> first green week after nine red lift BTC off $45.7K support,
-> but the Dec 9-10 rejection at $50.4K caps triple-witching upside.
+> Bitcoin $48,150 on Friday Dec 18: $571M ETF inflow, first green
+> week after nine red, lifts BTC off $45.7K; $50.4K rejection
+> caps triple-witching upside.
 
 - **Point prediction, Friday 18 December 2026 close:** $48,150
 - **Expected range:** $45,800 – $49,800

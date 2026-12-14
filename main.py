@@ -18,9 +18,9 @@ below $50,000.
 import os
 
 ENTRY = (
-    "Bitcoin $48,150 on Friday Dec 18: $571M of ETF inflow and the "
-    "first green week after nine red lift BTC off $45.7K support, "
-    "but the Dec 9-10 rejection at $50.4K caps triple-witching upside."
+    "Bitcoin $48,150 on Friday Dec 18: $571M ETF inflow, first green "
+    "week after nine red, lifts BTC off $45.7K; $50.4K rejection "
+    "caps triple-witching upside."
 )
 
 # Stated uncertainty band around the point call (USD). The low edge
@@ -36,7 +36,7 @@ POINT_USD = 48_150
 def main() -> None:
     assert RANGE_LOW_USD < POINT_USD < RANGE_HIGH_USD
     assert "\n" not in ENTRY
-    assert 1 <= len(ENTRY) <= 280, len(ENTRY)
+    assert 1 <= len(ENTRY) <= 160, len(ENTRY)
     out_dir = "/output" if os.path.isdir("/output") else "."
     path = os.path.join(out_dir, "entry.txt")
     with open(path, "w", encoding="utf-8") as fh:
